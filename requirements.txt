@@ -1,0 +1,11 @@
+altgraph==0.17.5
+numpy==2.2.6
+opencv-python==4.12.0.88
+packaging==26.1
+pefile==2024.8.26
+pillow==12.2.0
+pyinstaller==6.20.0
+pyinstaller-hooks-contrib==2026.4
+pyrealsense2==2.56.5.9235
+pywin32-ctypes==0.2.3
+setuptools==82.0.1
