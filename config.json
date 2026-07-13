@@ -1,0 +1,15 @@
+{
+    "cameras": [{
+            "target_sn": "260422272729",
+            "server_ip": "10.244.116.191",
+            "server_port": 12345,
+            "reconnect_delay": 5
+        },
+        {
+            "target_sn": "260422274538",
+            "server_ip": "10.244.116.191",
+            "server_port": 12346,
+            "reconnect_delay": 5
+        }
+    ]
+}
